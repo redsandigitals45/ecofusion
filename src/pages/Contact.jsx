@@ -99,7 +99,7 @@ export default function Contact() {
                                 <div className="icon-badge" style={{ margin: 0 }}><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M21 10c0 6-9 12-9 12s-9-6-9-12a9 9 0 1 1 18 0Z" /><circle cx="12" cy="10" r="3" /></svg></div>
                                 <div>
                                     <strong style={{ display: 'block', fontSize: '15px' }}>Office</strong>
-                                    <span className="ink-soft">Sector 83, Noida, UP, India</span>
+                                    <span className="ink-soft">Dehradun, Uttarakhand, India</span>
                                 </div>
                             </div>
                         </div>
@@ -163,7 +163,7 @@ export default function Contact() {
             <section className="section-tight on-rose">
                 <div className="container" style={{ textAlign: 'center' }}>
                     <span className="eyebrow center" style={{ justifyContent: 'center' }}>Find Us</span>
-                    <h2 style={{ marginTop: '12px' }}>Noida, India</h2>
+                    <h2 style={{ marginTop: '12px' }}>Dehradun, India</h2>
                     <div style={{ marginTop: '28px', borderRadius: 'var(--radius-lg)', overflow: 'hidden', aspectRatio: '16/6', border: '1px solid var(--line)', background: 'var(--lavender-soft)', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
                         <span className="ink-soft" style={{ fontSize: '14px' }}>[Map embed — add office location]</span>
                     </div>
