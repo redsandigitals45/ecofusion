@@ -159,16 +159,6 @@ export default function Contact() {
 
                 </div>
             </section>
-
-            <section className="section-tight on-rose">
-                <div className="container" style={{ textAlign: 'center' }}>
-                    <span className="eyebrow center" style={{ justifyContent: 'center' }}>Find Us</span>
-                    <h2 style={{ marginTop: '12px' }}>Dehradun, India</h2>
-                    <div style={{ marginTop: '28px', borderRadius: 'var(--radius-lg)', overflow: 'hidden', aspectRatio: '16/6', border: '1px solid var(--line)', background: 'var(--lavender-soft)', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
-                        <span className="ink-soft" style={{ fontSize: '14px' }}>[Map embed — add office location]</span>
-                    </div>
-                </div>
-            </section>
         </>
     );
 }
